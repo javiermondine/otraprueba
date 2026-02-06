@@ -1,0 +1,26 @@
+/* Basic reset */
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color: #222; line-height:1.5; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.site-header{ background:#fff; border-bottom:1px solid #eee; }
+.site-title{ margin:0; padding:16px 0; font-size:1.25rem; }
+.hero{ position: relative; min-height:60vh; display:flex; align-items:center; color:#fff; }
+.hero-overlay{ position:absolute; inset:0; background: linear-gradient(0deg, rgba(0,0,0,0.45), rgba(0,0,0,0.45)); }
+.hero-inner{ position:relative; width:100%; }
+.hero{ background-image: url('https://cdn.hubblecontent.osi.office.net/m365content/publish/5592f243-e127-4bb4-82ab-20ad4a9ed5f2/thumbnails/xxlarge.jpg'); background-position:center; background-size:cover; }
+.hero-content{ text-align:center; margin: 120px 0; }
+.hero-content h1{ font-size:2.25rem; margin:0 0 .5rem; }
+.button{ display:inline-block; background:#0078d4; color:#fff; padding:10px 18px; border-radius:6px; text-decoration:none; }
+.intro{ padding:40px 0; }
+.intro-grid{ display:flex; gap:24px; align-items:center; }
+.intro-text{ flex:1; }
+.intro-image img{ width:100%; height:auto; border-radius:6px; }
+.features{ display:flex; gap:20px; padding:30px 0; }
+.feature{ flex:1; text-align:center; }
+.feature img{ width:100%; height:auto; border-radius:6px; }
+.cta{ padding:30px 0; }
+.cta-inner{ display:flex; gap:24px; align-items:center; }
+.cta-text{ flex:1; }
+.cta-image img{ width:100%; height:auto; border-radius:6px; }
+.site-footer{ padding:16px 0; text-align:center; border-top:1px solid #eee; margin-top:40px; }
+@media (max-width:800px){ .intro-grid, .cta-inner, .features{ flex-direction:column; } .hero-content{ margin:60px 0; } }
